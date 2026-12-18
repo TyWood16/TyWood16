@@ -1,6 +1,6 @@
 # Tyvez Woodberry
 
-**Supply chain analyst who builds and ships software and AI agents.**
+**Supply chain operator who builds and ships software and AI agents.**
 
 I run order operations for 30+ national accounts at The Coca-Cola Company, where I've worked for 5+ years, in SAP and Power BI every day. On my own time I build and ship software: live sites, an iOS and Android app, and a 16-agent AI system. I have an MBA, I'm self-taught as a developer, and I build with AI-assisted development (Claude Code).
 
