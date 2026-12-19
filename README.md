@@ -26,6 +26,41 @@ A faceless true-crime channel run end to end by a team of 16 AI agents I built: 
 
 `Claude Code` `Python` `ffmpeg` `ElevenLabs` `Blender` `RunPod`
 
+The agent files, rules and one video traced end to end: [empty-halls-agents](https://github.com/TyWood16/empty-halls-agents)
+
+---
+
+## Clean Cut Bookkeeping: a business run with AI agents
+
+I run my bookkeeping business for hair stylists and barbers with a team of Claude Code agents I built, plus a small Node server that does the sending and the alerts.
+
+- A lead agent, Nia, runs the schedule and launches the rest of the team
+- Leo finds stylists who publish a business email and writes the one personal line in each first email
+- Quinn reads every first email before it can go out, and code checks it again at send time
+- Replies are checked in code and ping my phone, and I can hold or edit any of them before they send
+- Sam writes a game plan before each sales call and reviews the recording after
+- Finn tracks every dollar the business spends, and content, video and design agents handle Instagram and the site
+- Daily send limits, stop and bounce handling and a pause switch are all enforced in code
+
+`Claude Code` `Node.js` `Gmail API` `Calendly` `Instagram API`
+
+The agent files and playbooks: [clean-cut-agents](https://github.com/TyWood16/clean-cut-agents)
+
+---
+
+## Trading Desk: a multi-agent research desk with hard loss limits
+
+A Chief of Staff agent, Clara, ran a team of specialist desks: forex and futures, Kalshi prediction markets, crypto, a CFO for money and risk, and content.
+
+- Every agent reads the same shared context and its own job description, and works from written skills
+- No rule reaches real money without a replay test on real prices and fees and a pass bar written before the results
+- Kill switches in code: daily stops, exposure caps, a win-rate brake and a losing-streak stop
+- I decide every move to real money, every higher limit and anything public
+
+`Claude Code` `Node.js` `Kalshi API` `backtesting`
+
+The agent briefs, skills and what we learned: [trading-desk-agents](https://github.com/TyWood16/trading-desk-agents)
+
 ---
 
 ## Grounded Studios: app, website and backend for an Atlanta Pilates studio
