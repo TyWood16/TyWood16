@@ -125,8 +125,8 @@ A car club for GTA 6: a searchable database of 440+ vehicles, 3D garage showcase
 ## What I work with
 
 - **Supply chain:** SAP (P08, P40), order management, discrepancy resolution, logistics and transportation, multi-site rollouts
-- **Analytics:** Power BI, SQL, Excel, Salesforce, Microsoft Copilot
+- **Analytics:** Power BI, SQL, Excel, Salesforce, Microsoft Copilot, Google Analytics, Vercel Analytics
 - **Web and mobile:** Next.js, React, TypeScript, Tailwind, React Native, Expo
-- **Data and backend:** Supabase, Postgres, Prisma, Node.js, Python
+- **Data and backend:** Supabase, Postgres, Firebase (Realtime Database, Cloud Messaging), Prisma, Node.js, Python
 - **AI and automation:** Claude Code, AI agents, Gmail API, Google Calendar
-- **Payments and infrastructure:** Stripe, Resend, Vercel, DigitalOcean
+- **Auth, payments and infrastructure:** Clerk, Stripe, Resend, Vercel, DigitalOcean (always-on servers for my agent teams)
