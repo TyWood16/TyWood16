@@ -118,7 +118,7 @@ A car club for GTA 6: a searchable database of 440+ vehicles, 3D garage showcase
 | | |
 |---|---|
 | [![Clean Cut Bookkeeping](assets/cleancut.jpg)](https://www.cleancutbk.com) | [![HEX REGS](assets/hexregs.jpg)](https://www.hexleagues.com) |
-| **[Clean Cut Bookkeeping](https://www.cleancutbk.com):** my bookkeeping business for hair stylists and barbers. I built the site, client portal and online quotes. | **[HEX REGS](https://www.hexleagues.com):** the site for a $5,000, 32-team Madden 27 pro franchise league. |
+| **[Clean Cut Bookkeeping](https://www.cleancutbk.com):** my bookkeeping business for hair stylists and barbers. I built the site, client portal and online quotes. | **[HEX REGS](https://www.hexleagues.com):** a paid client project. The site for a 32-team Madden 27 league with a $5,000 prize: live standings, a commissioner dashboard, and new YouTube episodes found automatically. |
 
 ---
 
