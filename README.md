@@ -4,7 +4,7 @@
 
 I run order operations for 30+ national accounts at The Coca-Cola Company, where I've worked for 5+ years, in SAP and Power BI every day. On my own time I build and ship software: live sites, an iOS and Android app, and a 16-agent AI system. I have an MBA, I'm self-taught as a developer, and I build with AI-assisted development (Claude Code).
 
-[Portfolio](https://tyvezwoodberry.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tyvezwoodberry)
+[Portfolio](https://tyvezwoodberry.com) · [LinkedIn](https://www.linkedin.com/in/tyvezwoodberry)
 
 > My code lives in private repos. This page shows what each project is and how it's built. Happy to walk through any of it live.
 
